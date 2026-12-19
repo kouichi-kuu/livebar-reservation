@@ -1,0 +1,99 @@
+# ========================================
+# Maven・ビルド生成物
+# ========================================
+target/
+build/
+bin/
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven WrapperはGit管理に含める
+!.mvn/wrapper/maven-wrapper.jar
+
+# ========================================
+# Eclipse関連
+# ========================================
+.project
+.classpath
+.settings/
+.factorypath
+.apt_generated/
+.apt_generated_tests/
+.metadata/
+.springBeans
+.sts4-cache/
+
+# ========================================
+# その他IDE・エディタ関連
+# ========================================
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# ========================================
+# 環境変数・機密情報
+# ========================================
+.env
+.env.*
+!.env.example
+livebar.env
+application-local.properties
+application-local.yml
+application-local.yaml
+application-secret.properties
+application-secret.yml
+application-secret.yaml
+
+# ========================================
+# AWS・SSH・証明書関連
+# ========================================
+.aws/
+.ssh/
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.truststore
+
+# ========================================
+# DBダンプ・バックアップ
+# ========================================
+*.sql
+*.dump
+*.bak
+*.backup
+
+# DB初期化用SQL・マイグレーションは管理対象
+!src/main/resources/schema.sql
+!src/main/resources/data.sql
+!src/main/resources/db/migration/*.sql
+
+# ========================================
+# ログ・一時ファイル
+# ========================================
+logs/
+*.log
+*.tmp
+*.swp
+*.pid
+hs_err_pid*
+
+# ========================================
+# OS関連
+# ========================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ========================================
+# Reactビルド同梱ファイル
+# ========================================
+src/main/resources/static/assets/
+src/main/resources/static/index.html
+src/main/resources/static/vite.svg
